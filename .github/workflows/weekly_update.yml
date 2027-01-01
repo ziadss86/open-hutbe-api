@@ -3,7 +3,7 @@ name: Weekly Hutbe Update
 on:
   schedule:
     # Runs every Friday at 11:00 Istanbul time (08:00 UTC).
-    - cron: '0 8 * * 5'
+    - cron: '15 8 * * 5'
   workflow_dispatch: # Allows manual trigger
 
 concurrency:
